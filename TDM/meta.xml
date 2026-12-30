@@ -1,0 +1,6 @@
+<meta>
+    <info author="Sina" name="Team Deathmatch" type="script" version="1.0" description="TDM with lobbies, panel, skins and crosshair" />
+    <script src="server.lua" type="server" />
+    <script src="client.lua" type="client" />
+    <file src="tdma-DrA-Arena.map" download="false" />
+</meta>

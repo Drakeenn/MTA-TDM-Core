@@ -1,0 +1,313 @@
+<!--            tdma-DrA-Arena  by  eXo|Dragon[Ger]            -->
+<map mod="deathmatch" version="1.0">
+   <meta>
+      <author>eXo|Dragon[Ger]</author>
+      <description>tdma-DrA-Arena</description>
+   </meta>
+   <gamesettings interior="0" respawntime="5000" maxkills="50" ff="on"/>
+   <gametime m="00" h="12" locked="false"/>
+
+    <base team="Red" red="255" green="0" blue="0">
+      <weapon model="30" ammo="150"/>
+      <weapon model="22" ammo="50"/>
+      <weapon model="6" ammo="1"/>
+      <skin model="170"/>
+      <skin model="97"/>
+      <skin model="243"/>
+      <skin model="193"/>
+      <skin model="35"/>
+        <spawn posX="365.961700" posY="423.744354" posZ="4.596632" rot="0" randx="1" randy="1" randz="0"/>
+        <spawn posX="365.961700" posY="431.744354" posZ="4.596632" rot="0" randx="1" randy="1" randz="0"/>
+        <spawn posX="365.961700" posY="440.344269" posZ="4.596632" rot="0" randx="1" randy="1" randz="0"/>
+        <spawn posX="365.961700" posY="448.494354" posZ="4.596632" rot="0" randx="1" randy="1" randz="0"/>
+        <spawn posX="356.461700" posY="442.244354" posZ="4.596632" rot="90" randx="1" randy="1" randz="0"/>
+    </base>
+
+    <base team="Green" red="0" green="255" blue="0">
+      <weapon model="30" ammo="150"/>
+      <weapon model="22" ammo="50"/>
+      <weapon model="6" ammo="1"/>
+      <skin model="250"/>
+      <skin model="45"/>
+      <skin model="207"/>
+      <skin model="191"/>
+      <skin model="276"/>
+        <spawn posX="170.445755" posY="466.709381" posZ="4.496631" rot="180" randx="1" randy="1" randz="0"/>
+        <spawn posX="170.445755" posY="441.434387" posZ="4.496631" rot="180" randx="1" randy="1" randz="0"/>
+        <spawn posX="170.445755" posY="458.934387" posZ="4.496631" rot="180" randx="1" randy="1" randz="0"/>
+        <spawn posX="180.195755" posY="448.184387" posZ="4.496631" rot="270" randx="1" randy="1" randz="0"/>
+        <spawn posX="170.445755" posY="450.184387" posZ="4.496631" rot="180" randx="1" randy="1" randz="0"/>
+    </base>
+
+	<object name="object (0)" posX="312.618988" posY="435.861542" posZ="4.994880" rotX="0.0000" rotY="0.0000" rotZ="11.2500" model="3279" />
+	<object name="object (1)" posX="369.699982" posY="456.993256" posZ="3.786148" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="14394" />
+	<object name="object (2)" posX="237.394897" posY="444.507019" posZ="11.657166" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="4186" />
+	<object name="object (3)" posX="299.073547" posY="444.499207" posZ="4.158092" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3985" />
+	<object name="object (4)" posX="353.384552" posY="460.634857" posZ="3.094054" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="3458" />
+	<object name="object (5)" posX="353.384552" posY="465.634857" posZ="3.094054" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="3458" />
+	<object name="object (6)" posX="353.384552" posY="470.634857" posZ="3.094054" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="3458" />
+	<object name="object (7)" posX="289.051331" posY="479.261169" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="33.7500" model="980" />
+	<object name="object (8)" posX="279.651184" posY="474.435944" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="11.2500" model="980" />
+	<object name="object (9)" posX="271.651184" posY="473.286041" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (10)" posX="254.301331" posY="479.261169" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="326.2500" model="980" />
+	<object name="object (11)" posX="263.625824" posY="474.435944" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="348.7500" model="980" />
+	<object name="object (12)" posX="289.801147" posY="482.986115" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (13)" posX="289.801147" posY="488.461121" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (14)" posX="278.351135" posY="482.986115" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (15)" posX="264.776276" posY="482.986115" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (16)" posX="253.301270" posY="482.986115" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (17)" posX="253.301270" posY="488.486115" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (18)" posX="279.601135" posY="477.486115" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (19)" posX="263.526215" posY="477.486115" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="0.0000" model="980" />
+	<object name="object (20)" posX="271.564331" posY="483.900848" posZ="14.519126" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="7522" />
+	<object name="object (21)" posX="309.502380" posY="485.971222" posZ="2.364319" rotX="21.4859" rotY="0.0000" rotZ="90.0000" model="4199" />
+	<object name="object (22)" posX="271.526093" posY="479.961243" posZ="10.067650" rotX="89.9831" rotY="0.0000" rotZ="270.0000" model="980" />
+	<object name="object (23)" posX="275.265320" posY="488.232483" posZ="-2.090208" rotX="0.0000" rotY="327.3414" rotZ="180.0000" model="3458" />
+	<object name="object (24)" posX="267.865417" posY="488.232483" posZ="-2.090208" rotX="0.0000" rotY="32.6586" rotZ="180.0000" model="3458" />
+	<object name="object (25)" posX="294.133148" posY="502.270447" posZ="4.221526" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="7191" />
+	<object name="object (26)" posX="291.010803" posY="477.561737" posZ="10.298520" rotX="0.0000" rotY="0.0000" rotZ="38.0471" model="3578" />
+	<object name="object (27)" posX="282.060974" posY="472.628021" posZ="10.298520" rotX="0.0000" rotY="0.0000" rotZ="19.8443" model="3578" />
+	<object name="object (28)" posX="261.060669" posY="472.653015" posZ="10.298520" rotX="0.0000" rotY="0.0000" rotZ="339.1415" model="3578" />
+	<object name="object (29)" posX="252.060730" posY="477.603149" posZ="10.298520" rotX="0.0000" rotY="0.0000" rotZ="323.5944" model="3578" />
+	<object name="object (30)" posX="233.602478" posY="485.971222" posZ="2.364319" rotX="338.5141" rotY="0.0000" rotZ="90.0000" model="4199" />
+	<object name="object (31)" posX="342.472534" posY="510.403595" posZ="9.035957" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="5309" />
+	<object name="object (32)" posX="310.149139" posY="465.271576" posZ="12.643262" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="3601" />
+	<object name="object (33)" posX="270.086304" posY="528.942261" posZ="14.464041" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="3980" />
+	<object name="object (34)" posX="248.958069" posY="502.270447" posZ="4.221526" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="7191" />
+	<object name="object (35)" posX="242.735596" posY="428.298920" posZ="13.176425" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3601" />
+	<object name="object (36)" posX="276.697601" posY="401.376129" posZ="6.132102" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="8947" />
+	<object name="object (37)" posX="253.197601" posY="401.376129" posZ="6.130831" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="8947" />
+	<object name="object (38)" posX="255.422058" posY="403.050720" posZ="6.125871" rotX="0.0000" rotY="0.0000" rotZ="33.7500" model="8947" />
+	<object name="object (39)" posX="274.922058" posY="403.050720" posZ="6.129611" rotX="0.0000" rotY="0.0000" rotZ="326.2500" model="8947" />
+	<object name="object (40)" posX="267.696930" posY="405.725739" posZ="6.129611" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="8947" />
+	<object name="object (41)" posX="262.447113" posY="405.725739" posZ="6.127117" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="8947" />
+	<object name="object (42)" posX="290.821777" posY="401.471680" posZ="5.991283" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="14414" />
+	<object name="object (43)" posX="290.821777" posY="405.446747" posZ="5.991283" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="14414" />
+	<object name="object (44)" posX="239.070984" posY="405.446747" posZ="5.991283" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="14414" />
+	<object name="object (45)" posX="239.070984" posY="401.446747" posZ="5.991283" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="14414" />
+	<object name="object (46)" posX="232.472839" posY="401.108704" posZ="-0.894168" rotX="325.6225" rotY="0.0000" rotZ="90.0000" model="8947" />
+	<object name="object (47)" posX="236.992126" posY="407.899719" posZ="6.818941" rotX="0.0000" rotY="324.7631" rotZ="0.0000" model="3578" />
+	<object name="object (48)" posX="293.041992" posY="407.899719" posZ="6.818941" rotX="0.0000" rotY="324.7631" rotZ="180.0000" model="3578" />
+	<object name="object (49)" posX="297.422913" posY="401.133698" posZ="-0.719169" rotX="325.6225" rotY="0.0000" rotZ="270.0000" model="8947" />
+	<object name="object (50)" posX="183.109497" posY="419.884857" posZ="3.094054" rotX="0.0000" rotY="0.0000" rotZ="0.0002" model="3458" />
+	<object name="object (51)" posX="183.109497" posY="424.884857" posZ="3.094054" rotX="0.0000" rotY="0.0000" rotZ="0.0001" model="3458" />
+	<object name="object (52)" posX="183.109497" posY="429.884857" posZ="3.094054" rotX="0.0000" rotY="0.0000" rotZ="0.0002" model="3458" />
+	<object name="object (53)" posX="166.832077" posY="433.522766" posZ="3.784603" rotX="0.0000" rotY="0.0000" rotZ="270.0001" model="14394" />
+	<object name="object (54)" posX="362.524963" posY="456.993256" posZ="3.786148" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="14394" />
+	<object name="object (55)" posX="173.857071" posY="433.522766" posZ="3.784603" rotX="0.0000" rotY="0.0000" rotZ="270.0001" model="14394" />
+	<object name="object (56)" posX="194.846359" posY="459.321167" posZ="10.903558" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="3887" />
+	<object name="object (57)" posX="179.881104" posY="460.014252" posZ="4.530092" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="1684" />
+	<object name="object (58)" posX="179.881104" posY="469.938965" posZ="4.530092" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="1684" />
+	<object name="object (59)" posX="179.881104" posY="437.464264" posZ="4.530092" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="1684" />
+	<object name="object (60)" posX="179.881104" posY="437.464264" posZ="7.505093" rotX="0.0000" rotY="0.0000" rotZ="270.0001" model="1684" />
+	<object name="object (61)" posX="179.881104" posY="460.014252" posZ="7.530093" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="1684" />
+	<object name="object (62)" posX="179.881104" posY="469.938965" posZ="7.530092" rotX="0.0000" rotY="0.0000" rotZ="270.0001" model="1684" />
+	<object name="object (63)" posX="186.881104" posY="434.539185" posZ="4.530094" rotX="0.0000" rotY="0.0000" rotZ="0.0002" model="1684" />
+	<object name="object (64)" posX="186.881104" posY="434.569214" posZ="7.505090" rotX="0.0000" rotY="0.0000" rotZ="180.0002" model="1684" />
+	<object name="object (65)" posX="182.746796" posY="518.004761" posZ="3.020068" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="8356" />
+	<object name="object (66)" posX="199.059143" posY="476.089691" posZ="11.007933" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="3361" />
+	<object name="object (67)" posX="191.753448" posY="447.630188" posZ="5.145504" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="3361" />
+	<object name="object (68)" posX="235.752243" posY="422.148041" posZ="5.261910" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="11479" />
+	<object name="object (69)" posX="317.112610" posY="471.506042" posZ="5.304770" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="11479" />
+	<object name="object (70)" posX="341.596741" posY="431.221558" posZ="10.903558" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="3887" />
+	<object name="object (71)" posX="353.671936" posY="485.504761" posZ="3.120069" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="8356" />
+	<object name="object (72)" posX="356.481995" posY="420.608337" posZ="4.686507" rotX="0.0000" rotY="0.0000" rotZ="270.0001" model="1684" />
+	<object name="object (73)" posX="356.481995" posY="430.683380" posZ="4.686507" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="1684" />
+	<object name="object (74)" posX="356.481995" posY="453.058228" posZ="4.686507" rotX="0.0000" rotY="0.0000" rotZ="270.0001" model="1684" />
+	<object name="object (75)" posX="356.481995" posY="453.058228" posZ="7.686507" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="1684" />
+	<object name="object (76)" posX="356.481995" posY="420.608337" posZ="7.686507" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="1684" />
+	<object name="object (77)" posX="356.481995" posY="430.683380" posZ="7.686507" rotX="0.0000" rotY="0.0000" rotZ="270.0001" model="1684" />
+	<object name="object (78)" posX="349.457001" posY="455.998230" posZ="4.661501" rotX="0.0000" rotY="0.0000" rotZ="180.0001" model="1684" />
+	<object name="object (79)" posX="349.457001" posY="455.905640" posZ="7.686504" rotX="0.0000" rotY="0.0000" rotZ="0.0001" model="1684" />
+	<object name="object (80)" posX="337.334137" posY="414.414673" posZ="11.007933" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3361" />
+	<object name="object (81)" posX="344.753571" posY="442.980347" posZ="5.145504" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="3361" />
+	<object name="object (82)" posX="382.696655" posY="444.300110" posZ="15.018782" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="4048" />
+	<object name="object (83)" posX="343.745728" posY="415.062958" posZ="9.109266" rotX="0.0000" rotY="9.4538" rotZ="270.0000" model="3117" />
+	<object name="object (84)" posX="372.733368" posY="381.928131" posZ="14.837572" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="4552" />
+	<object name="object (85)" posX="275.818756" posY="348.004181" posZ="19.759739" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="5708" />
+	<object name="object (86)" posX="300.111664" posY="362.236267" posZ="5.976577" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="5413" />
+	<object name="object (87)" posX="218.361664" posY="368.961273" posZ="5.976577" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="5413" />
+	<object name="object (88)" posX="198.723907" posY="396.369385" posZ="4.542800" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="4018" />
+	<object name="object (89)" posX="342.472534" posY="510.403595" posZ="19.035957" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="5309" />
+	<object name="object (90)" posX="193.960739" posY="380.112457" posZ="9.633732" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="5309" />
+	<object name="object (91)" posX="193.960739" posY="380.112457" posZ="19.633732" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="5309" />
+	<object name="object (92)" posX="153.734894" posY="446.235779" posZ="15.013834" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="4048" />
+	<object name="object (93)" posX="192.674225" posY="475.419983" posZ="9.115280" rotX="0.0000" rotY="9.4538" rotZ="90.0001" model="3117" />
+	<object name="object (94)" posX="341.444305" posY="444.138092" posZ="13.847420" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="3117" />
+	<object name="object (95)" posX="341.444305" posY="427.063049" posZ="13.497417" rotX="0.0000" rotY="347.9679" rotZ="90.0000" model="3117" />
+	<object name="object (96)" posX="341.444305" posY="447.638092" posZ="13.847420" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="3117" />
+	<object name="object (97)" posX="341.444305" posY="440.563110" posZ="13.847420" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="3117" />
+	<object name="object (98)" posX="341.444305" posY="437.063110" posZ="13.847420" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="3117" />
+	<object name="object (99)" posX="341.444305" posY="433.813110" posZ="13.847420" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="3117" />
+	<object name="object (100)" posX="195.040955" posY="460.058380" posZ="13.845146" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3117" />
+	<object name="object (101)" posX="195.040955" posY="463.558441" posZ="13.445152" rotX="0.0000" rotY="347.1084" rotZ="270.0000" model="3117" />
+	<object name="object (102)" posX="195.040955" posY="446.558380" posZ="13.845146" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3117" />
+	<object name="object (103)" posX="195.040955" posY="456.558380" posZ="13.845146" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3117" />
+	<object name="object (104)" posX="195.040955" posY="453.058380" posZ="13.845146" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3117" />
+	<object name="object (105)" posX="195.040955" posY="449.808380" posZ="13.845146" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3117" />
+	<object name="object (106)" posX="195.040955" posY="443.008331" posZ="13.845146" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3117" />
+	<object name="object (107)" posX="165.933746" posY="492.043854" posZ="20.806389" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="17533" />
+	<object name="object (108)" posX="380.723694" posY="385.625000" posZ="2.405265" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="4019" />
+	<object name="object (109)" posX="203.528763" posY="505.132477" posZ="17.251469" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="4193" />
+	<object name="object (110)" posX="269.320801" posY="333.898804" posZ="39.136490" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="4007" />
+	<object name="object (111)" posX="246.242264" posY="549.801941" posZ="47.220482" rotX="0.0000" rotY="0.0000" rotZ="11.2500" model="4002" />
+	<object name="object (112)" posX="131.173874" posY="389.756714" posZ="32.646301" rotX="0.0000" rotY="0.0000" rotZ="22.5000" model="17533" />
+	<object name="object (113)" posX="159.422134" posY="324.821106" posZ="36.022713" rotX="0.0000" rotY="0.0000" rotZ="191.2500" model="4113" />
+	<object name="object (114)" posX="411.785675" posY="506.056030" posZ="69.629051" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="4550" />
+	<object name="object (115)" posX="355.055420" posY="604.070923" posZ="59.102516" rotX="0.0000" rotY="0.0000" rotZ="303.7500" model="4563" />
+	<object name="object (116)" posX="208.358429" posY="263.821075" posZ="107.528000" rotX="0.0000" rotY="0.0000" rotZ="146.2500" model="4564" />
+	<object name="object (117)" posX="357.813904" posY="305.789307" posZ="52.573902" rotX="0.0000" rotY="0.0000" rotZ="45.0000" model="4571" />
+	<object name="object (118)" posX="463.086273" posY="396.124573" posZ="89.720772" rotX="0.0000" rotY="0.0000" rotZ="337.5000" model="4585" />
+	<object name="object (119)" posX="76.947586" posY="474.821655" posZ="49.679062" rotX="0.0000" rotY="0.0000" rotZ="348.7500" model="4602" />
+	<object name="object (120)" posX="325.394379" posY="387.323120" posZ="45.191956" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="6928" />
+	<object name="object (121)" posX="313.296326" posY="512.338806" posZ="46.880928" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="6928" />
+	<object name="object (122)" posX="249.214844" posY="451.196930" posZ="6.554554" rotX="0.0000" rotY="0.0000" rotZ="303.7500" model="3502" />
+	<object name="object (123)" posX="282.465851" posY="427.095062" posZ="6.530480" rotX="0.0000" rotY="0.0000" rotZ="56.2500" model="3502" />
+	<object name="object (124)" posX="341.444305" posY="430.588226" posZ="13.847420" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="3117" />
+	<object name="object (125)" posX="343.216949" posY="452.292236" posZ="17.228708" rotX="0.0000" rotY="0.0000" rotZ="236.2500" model="10008" />
+	<object name="object (126)" posX="315.605530" posY="452.161072" posZ="5.750441" rotX="0.0000" rotY="0.0000" rotZ="202.5000" model="3594" />
+	<object name="object (127)" posX="322.174683" posY="444.455444" posZ="5.750443" rotX="0.0000" rotY="0.0000" rotZ="56.2500" model="3594" />
+	<object name="object (128)" posX="236.500885" posY="441.163269" posZ="5.757092" rotX="0.0000" rotY="0.0000" rotZ="33.7500" model="3594" />
+	<object name="object (129)" posX="228.854385" posY="448.388245" posZ="5.757092" rotX="0.0000" rotY="0.0000" rotZ="247.5000" model="3594" />
+	<object name="object (130)" posX="248.889282" posY="436.321259" posZ="5.255817" rotX="0.0000" rotY="0.0000" rotZ="112.5000" model="1372" />
+	<object name="object (131)" posX="247.568695" posY="439.829742" posZ="5.255816" rotX="0.0000" rotY="0.0000" rotZ="101.2500" model="1372" />
+	<object name="object (132)" posX="301.928864" posY="456.091370" posZ="5.256744" rotX="0.0000" rotY="0.0000" rotZ="236.2500" model="1372" />
+	<object name="object (133)" posX="308.218994" posY="448.740417" posZ="5.256744" rotX="0.0000" rotY="0.0000" rotZ="337.5001" model="1372" />
+	<object name="object (134)" posX="271.485992" posY="466.962158" posZ="6.269754" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="1365" />
+	<object name="object (135)" posX="265.730591" posY="423.962982" posZ="6.329462" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1358" />
+	<object name="object (136)" posX="278.690338" posY="426.204254" posZ="5.838152" rotX="0.0000" rotY="0.0000" rotZ="337.5000" model="1338" />
+	<object name="object (137)" posX="249.027557" posY="457.760529" posZ="6.337226" rotX="0.0000" rotY="0.0000" rotZ="292.5000" model="1338" />
+	<object name="object (138)" posX="263.326447" posY="429.444336" posZ="5.843889" rotX="0.0000" rotY="37.8152" rotZ="303.7500" model="1327" />
+	<object name="object (139)" posX="281.268341" posY="469.904633" posZ="5.869815" rotX="0.0000" rotY="37.8152" rotZ="101.2500" model="1327" />
+	<object name="object (140)" posX="268.589050" posY="458.919586" posZ="5.582702" rotX="0.0000" rotY="0.0000" rotZ="348.7500" model="1299" />
+	<object name="object (141)" posX="277.744263" posY="435.899384" posZ="5.582702" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1299" />
+	<object name="object (142)" posX="265.291016" posY="474.966553" posZ="10.999382" rotX="0.0000" rotY="0.0000" rotZ="78.7500" model="922" />
+	<object name="object (143)" posX="249.068298" posY="410.359131" posZ="10.322327" rotX="0.0000" rotY="0.0000" rotZ="101.2500" model="1365" />
+	<object name="object (144)" posX="281.532654" posY="402.600128" posZ="10.328558" rotX="0.0000" rotY="0.0000" rotZ="281.2500" model="1365" />
+	<object name="object (145)" posX="260.782593" posY="405.411560" posZ="10.065552" rotX="0.0000" rotY="309.2932" rotZ="0.0000" model="3594" />
+	<object name="object (146)" posX="262.932556" posY="405.411560" posZ="10.065552" rotX="0.0000" rotY="309.2932" rotZ="180.0000" model="3594" />
+	<object name="object (147)" posX="261.688721" posY="400.454376" posZ="10.615551" rotX="332.4980" rotY="346.2490" rotZ="166.0172" model="3594" />
+	<object name="object (148)" posX="295.860565" posY="421.350433" posZ="6.722227" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="6299" />
+	<object name="object (149)" posX="231.388687" posY="460.390991" posZ="7.146304" rotX="0.0000" rotY="0.0000" rotZ="11.2500" model="6299" />
+	<object name="object (150)" posX="277.819489" posY="474.915771" posZ="10.999397" rotX="0.0000" rotY="0.0000" rotZ="281.2500" model="922" />
+	<object name="object (151)" posX="253.616776" posY="480.539948" posZ="11.393012" rotX="0.0000" rotY="0.0000" rotZ="45.0000" model="1257" />
+	<object name="object (152)" posX="286.987549" posY="479.205780" posZ="11.391965" rotX="0.0000" rotY="0.0000" rotZ="112.5001" model="1257" />
+	<object name="object (153)" posX="277.280334" posY="410.978882" posZ="9.588910" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (154)" posX="247.601318" posY="398.124481" posZ="9.590130" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (155)" posX="254.769577" posY="443.739349" posZ="5.531669" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (156)" posX="290.656708" posY="462.525848" posZ="5.532597" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (157)" posX="272.431824" posY="478.747711" posZ="10.518585" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (158)" posX="245.483124" posY="467.533203" posZ="6.031671" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (159)" posX="203.414383" posY="446.320190" posZ="11.946465" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (160)" posX="203.414536" posY="459.991516" posZ="11.861764" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (161)" posX="203.414536" posY="459.888794" posZ="16.012060" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (162)" posX="203.414383" posY="446.267242" posZ="16.105934" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (163)" posX="203.414551" posY="433.724854" posZ="16.068016" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (164)" posX="203.414551" posY="433.724854" posZ="11.766065" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (165)" posX="203.414520" posY="472.286743" posZ="11.744214" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (166)" posX="203.414520" posY="472.221100" posZ="15.968135" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (167)" posX="333.028564" posY="430.433105" posZ="11.203025" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (168)" posX="333.028564" posY="430.484528" posZ="16.027534" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (169)" posX="333.028717" posY="444.152191" posZ="15.701283" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (170)" posX="333.028717" posY="444.098877" posZ="11.654489" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (171)" posX="333.028564" posY="457.006104" posZ="15.576425" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (172)" posX="333.028564" posY="456.797913" posZ="11.768192" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (173)" posX="333.028564" posY="418.247955" posZ="15.877103" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (174)" posX="333.028564" posY="418.178802" posZ="11.683760" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (175)" posX="313.047852" posY="447.577637" posZ="5.525017" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (176)" posX="222.703430" posY="440.730682" posZ="5.531671" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1225" />
+	<object name="object (177)" posX="262.334473" posY="416.610992" posZ="10.062841" rotX="0.0000" rotY="0.0000" rotZ="67.5000" model="923" />
+	<object name="object (178)" posX="273.842285" posY="406.904053" posZ="10.065332" rotX="0.0000" rotY="0.0000" rotZ="101.2500" model="923" />
+	<object name="object (179)" posX="255.889374" posY="396.561951" posZ="10.064062" rotX="0.0000" rotY="0.0000" rotZ="112.5000" model="923" />
+	<object name="object (180)" posX="332.941193" posY="452.155212" posZ="19.984261" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="922" />
+	<object name="object (181)" posX="332.905701" posY="434.997070" posZ="19.934246" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="922" />
+	<object name="object (182)" posX="203.498383" posY="440.333710" posZ="19.959261" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="922" />
+	<object name="object (183)" posX="203.501312" posY="457.319672" posZ="19.907755" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="922" />
+	<object name="object (184)" posX="262.862335" posY="468.538513" posZ="5.152168" rotX="0.0000" rotY="0.0000" rotZ="348.7500" model="1438" />
+	<object name="object (185)" posX="269.872223" posY="425.620728" posZ="5.153094" rotX="0.0000" rotY="0.0000" rotZ="303.7500" model="1438" />
+	<object name="object (186)" posX="281.732208" posY="416.598206" posZ="5.099320" rotX="0.0000" rotY="0.0000" rotZ="22.5000" model="1438" />
+	<object name="object (187)" posX="255.223236" posY="419.555481" posZ="5.152168" rotX="0.0000" rotY="0.0000" rotZ="191.2500" model="1438" />
+	<object name="object (188)" posX="284.090698" posY="456.556549" posZ="5.645958" rotX="0.0000" rotY="0.0000" rotZ="202.5000" model="1440" />
+	<object name="object (189)" posX="283.807831" posY="471.112427" posZ="5.778491" rotX="0.0000" rotY="0.0000" rotZ="22.5000" model="1441" />
+	<object name="object (190)" posX="301.276733" posY="461.187012" posZ="5.645958" rotX="0.0000" rotY="0.0000" rotZ="281.2500" model="1440" />
+	<object name="object (191)" posX="312.216736" posY="422.382690" posZ="6.388146" rotX="0.0000" rotY="0.0000" rotZ="225.0000" model="1440" />
+	<object name="object (192)" posX="299.759766" posY="420.491150" posZ="5.153094" rotX="0.0000" rotY="0.0000" rotZ="303.7500" model="1438" />
+	<object name="object (193)" posX="293.416077" posY="433.858734" posZ="5.153094" rotX="0.0000" rotY="0.0000" rotZ="202.5000" model="1438" />
+	<object name="object (194)" posX="315.799072" posY="458.358093" posZ="5.638380" rotX="0.0000" rotY="0.0000" rotZ="11.2500" model="1440" />
+	<object name="object (195)" posX="265.330902" posY="444.345276" posZ="6.247171" rotX="0.0000" rotY="0.0000" rotZ="292.5000" model="1224" />
+	<object name="object (196)" posX="265.099152" posY="448.118805" posZ="6.247173" rotX="0.0000" rotY="0.0000" rotZ="258.7500" model="1224" />
+	<object name="object (197)" posX="264.521484" posY="449.745758" posZ="6.247171" rotX="0.0000" rotY="0.0000" rotZ="303.7500" model="1224" />
+	<object name="object (198)" posX="264.738464" posY="442.659607" posZ="6.247170" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="1224" />
+	<object name="object (199)" posX="265.135376" posY="443.481781" posZ="7.346684" rotX="0.0000" rotY="0.0000" rotZ="247.5000" model="1224" />
+	<object name="object (200)" posX="264.694092" posY="449.006592" posZ="7.422099" rotX="0.0000" rotY="0.0000" rotZ="281.2500" model="1224" />
+	<object name="object (201)" posX="280.556732" posY="446.528351" posZ="5.582702" rotX="0.0000" rotY="0.0000" rotZ="67.5000" model="1299" />
+	<object name="object (202)" posX="279.856445" posY="442.189270" posZ="5.582702" rotX="0.0000" rotY="0.0000" rotZ="303.7500" model="1299" />
+	<object name="object (203)" posX="291.316376" posY="455.839661" posZ="5.645958" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="1440" />
+	<object name="object (204)" posX="300.231171" posY="448.262451" posZ="5.582702" rotX="0.0000" rotY="0.0000" rotZ="326.2500" model="1299" />
+	<object name="object (205)" posX="299.901978" posY="445.309753" posZ="5.582702" rotX="0.0000" rotY="0.0000" rotZ="11.2500" model="1299" />
+	<object name="object (206)" posX="301.833405" posY="441.227692" posZ="5.582702" rotX="0.0000" rotY="0.0000" rotZ="56.2500" model="1299" />
+	<object name="object (207)" posX="292.043091" posY="438.798523" posZ="6.094816" rotX="0.0000" rotY="0.0000" rotZ="303.7500" model="1327" />
+	<object name="object (208)" posX="290.095337" posY="438.083771" posZ="6.094816" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="1327" />
+	<object name="object (209)" posX="288.198853" posY="438.684235" posZ="6.094815" rotX="0.0000" rotY="0.0000" rotZ="236.2501" model="1327" />
+	<object name="object (210)" posX="287.613190" posY="451.649200" posZ="6.094816" rotX="0.0000" rotY="0.0000" rotZ="303.7500" model="1327" />
+	<object name="object (211)" posX="289.254211" posY="452.115021" posZ="6.094816" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="1327" />
+	<object name="object (212)" posX="290.853088" posY="451.570099" posZ="6.094816" rotX="0.0000" rotY="0.0000" rotZ="225.0000" model="1327" />
+	<object name="object (213)" posX="290.501831" posY="452.809937" posZ="6.094816" rotX="0.0000" rotY="27.5020" rotZ="247.5000" model="1327" />
+	<object name="object (214)" posX="288.204437" posY="452.857117" posZ="6.094816" rotX="0.0000" rotY="27.5020" rotZ="281.2500" model="1327" />
+	<object name="object (215)" posX="286.841278" posY="452.947021" posZ="5.594816" rotX="0.0000" rotY="48.1285" rotZ="315.0000" model="1327" />
+	<object name="object (216)" posX="291.066559" posY="438.019928" posZ="6.094816" rotX="0.0000" rotY="27.5020" rotZ="112.5001" model="1327" />
+	<object name="object (217)" posX="288.753906" posY="437.807404" posZ="6.094816" rotX="0.0000" rotY="27.5020" rotZ="56.2500" model="1327" />
+	<object name="object (218)" posX="289.660889" posY="435.913452" posZ="5.744818" rotX="0.0000" rotY="271.4780" rotZ="58.8283" model="1327" />
+	<object name="object (219)" posX="271.745331" posY="472.621674" posZ="10.998834" rotX="0.0000" rotY="0.0000" rotZ="0.0001" model="922" />
+	<object name="object (220)" posX="277.275970" posY="416.256805" posZ="10.051386" rotX="0.0000" rotY="0.0000" rotZ="337.5001" model="922" />
+	<object name="object (221)" posX="258.553040" posY="418.099335" posZ="10.056772" rotX="0.0000" rotY="0.0000" rotZ="11.2500" model="922" />
+	<object name="object (222)" posX="286.639832" posY="410.109833" posZ="9.957695" rotX="0.0000" rotY="0.0000" rotZ="135.0000" model="922" />
+	<object name="object (223)" posX="193.289627" posY="438.481598" posZ="17.228712" rotX="0.0000" rotY="0.0000" rotZ="56.2500" model="10008" />
+	<object name="object (224)" posX="217.853699" posY="449.718811" posZ="5.101532" rotX="0.0000" rotY="0.0000" rotZ="191.2500" model="3279" />
+	<object name="object (225)" posX="333.398651" posY="409.598114" posZ="9.045454" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3578" />
+	<object name="object (226)" posX="333.398651" posY="412.348114" posZ="9.045454" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3578" />
+	<object name="object (227)" posX="327.123413" posY="404.147797" posZ="9.045454" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="3578" />
+	<object name="object (228)" posX="317.123413" posY="404.147797" posZ="9.045454" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="3578" />
+	<object name="object (229)" posX="202.993881" posY="481.341064" posZ="9.069036" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3578" />
+	<object name="object (230)" posX="202.993881" posY="478.341064" posZ="9.069036" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3578" />
+	<object name="object (231)" posX="263.691956" posY="436.037628" posZ="7.010896" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="3502" />
+	<object name="object (232)" posX="265.689392" posY="454.510010" posZ="7.085896" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="3502" />
+	<object name="object (233)" posX="271.222137" posY="467.717651" posZ="8.133923" rotX="0.0000" rotY="0.0000" rotZ="292.5000" model="1338" />
+	<object name="object (234)" posX="301.322876" posY="439.824310" posZ="5.838152" rotX="0.0000" rotY="0.0000" rotZ="258.7500" model="1338" />
+	<object name="object (235)" posX="304.559784" posY="419.359467" posZ="6.580339" rotX="0.0000" rotY="0.0000" rotZ="281.2500" model="1338" />
+	<object name="object (236)" posX="252.820755" posY="418.068024" posZ="5.837225" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="1338" />
+	<object name="object (237)" posX="222.616760" posY="469.523529" posZ="6.337225" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="1338" />
+	<object name="object (238)" posX="319.519989" posY="470.580322" posZ="5.838152" rotX="0.0000" rotY="0.0000" rotZ="225.0000" model="1338" />
+	<object name="object (239)" posX="233.940765" posY="427.311981" posZ="6.337225" rotX="0.0000" rotY="0.0000" rotZ="258.7500" model="1338" />
+	<object name="object (240)" posX="232.682419" posY="462.559753" posZ="5.652166" rotX="0.0000" rotY="0.0000" rotZ="292.5000" model="1438" />
+	<object name="object (241)" posX="246.489777" posY="478.365387" posZ="5.158388" rotX="0.0000" rotY="0.0000" rotZ="337.5000" model="1438" />
+	<object name="object (242)" posX="252.967758" posY="466.679657" posZ="5.587996" rotX="0.0000" rotY="0.0000" rotZ="337.5000" model="1299" />
+	<object name="object (243)" posX="272.495361" posY="415.707825" posZ="10.062841" rotX="0.0000" rotY="0.0000" rotZ="90.0000" model="923" />
+	<object name="object (244)" posX="178.745468" posY="410.534332" posZ="10.238515" rotX="0.0000" rotY="0.0000" rotZ="180.0000" model="16070" />
+	<object name="object (245)" posX="357.683350" posY="479.983704" posZ="10.238515" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="16070" />
+	<object name="object (246)" posX="335.147552" posY="518.653564" posZ="9.035957" rotX="0.0000" rotY="0.0000" rotZ="270.0000" model="5309" />
+	<object name="object (247)" posX="201.485672" posY="371.787537" posZ="9.633732" rotX="0.0000" rotY="0.0000" rotZ="90.0001" model="5309" />
+	<object name="object (248)" posX="329.306793" posY="389.264709" posZ="0.373724" rotX="0.0000" rotY="0.0000" rotZ="0.0000" model="972" />
+
+    <pickup posX="265.245392" posY="446.101624" posZ="7.132257" type="16" amount="3" respawn="120000"/>
+    <pickup posX="271.520721" posY="475.486847" posZ="11.613099" type="31" amount="100" respawn="45000"/>
+    <pickup posX="264.659760" posY="413.018311" posZ="10.683155" type="31" amount="100" respawn="45000"/>
+    <pickup posX="217.753464" posY="449.829559" posZ="22.679657" type="34" amount="10" respawn="60000"/>
+    <pickup posX="312.719604" posY="435.711243" posZ="22.573009" type="34" amount="10" respawn="60000"/>
+    <pickup posX="271.440063" posY="465.386597" posZ="8.922613" type="Armor" amount="50" respawn="30000"/>
+    <pickup posX="261.117493" posY="386.320496" posZ="12.506550" type="Health" amount="50" respawn="45000"/>
+    <pickup posX="201.648819" posY="434.108459" posZ="20.591057" type="31" amount="100" respawn="60000"/>
+    <pickup posX="334.694397" posY="456.470276" posZ="20.591057" type="31" amount="100" respawn="60000"/>
+    <pickup posX="243.872559" posY="437.426331" posZ="6.625916" type="28" amount="100" respawn="30000"/>
+    <pickup posX="308.993256" posY="454.129150" posZ="6.619264" type="28" amount="100" respawn="30000"/>
+    <pickup posX="289.068848" posY="486.310883" posZ="6.126842" type="27" amount="21" respawn="45000"/>
+    <pickup posX="253.568848" posY="486.310883" posZ="6.126842" type="36" amount="2" respawn="12000"/>
+    <pickup posX="271.465729" posY="476.681396" posZ="6.126842" type="8" amount="1" respawn="60000"/>
+    <pickup posX="248.504257" posY="432.530609" posZ="17.982145" type="17" amount="2" respawn="90000"/>
+    <pickup posX="304.487213" posY="460.719360" posZ="17.448982" type="17" amount="2" respawn="90000"/>
+    <pickup posX="339.557953" posY="407.554169" posZ="10.302004" type="28" amount="100" respawn="30000"/>
+    <pickup posX="196.839462" posY="482.873169" posZ="10.303528" type="28" amount="100" respawn="30000"/>
+    <pickup posX="200.959488" posY="458.127289" posZ="11.223870" type="Armor" amount="25" respawn="45000"/>
+    <pickup posX="335.501343" posY="432.359222" posZ="11.223870" type="Armor" amount="25" respawn="45000"/>
+
+</map>
