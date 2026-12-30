@@ -16,6 +16,17 @@ The system includes customizable gameplay mechanics, combat features, and kill t
 - **Combat System** – Custom PvP gameplay mechanics.
 - **Modular Structure** – Designed for future improvements and additional features.
 
+## 🔫 Game Modes
+
+The game mode features multiple combat modes, each offering a different gameplay experience:
+
+- **AK Mode** – AK-based combat gameplay.
+- **M4 Mode** – M4-based combat gameplay.
+- **One Tap Mode** – Fast-paced combat where precision and accuracy are essential.
+- **Custom Modes** – Support for additional custom combat modes.
+
+Each mode provides a unique combat experience with its own gameplay style and settings.
+
 ## 🛠️ Built With
 
 - Lua
